@@ -1,0 +1,15 @@
+# Your data never goes into git
+rules.json
+day_*.json
+day_*.md
+calls.json
+timesheet_draft_*
+llm_cache.json
+manual_entries.json
+task_notes.json
+server_claude*.tsv
+phone_dumps/
+out/
+*.log
+windows/*.exe
+__pycache__/

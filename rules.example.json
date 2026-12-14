@@ -1,0 +1,48 @@
+{
+  "_readme": "Copy to rules.json and make it yours. Every value is a regular expression, matched case-insensitively against 'app | window title | ...'. Projects here are made up.",
+  "ignore": [
+    "\\b(bank|banking)\\b",
+    "food delivery",
+    "netflix|youtube music|spotify",
+    "\\| (personal|private) "
+  ],
+  "projects": [
+    {
+      "name": "Acme Shop",
+      "patterns": ["acme[- ]?shop", "\\bACME-\\d+\\b", "acme\\.example"],
+      "work_package": 101
+    },
+    {
+      "name": "Globex API",
+      "patterns": ["globex", "\\bGBX-\\d+\\b"],
+      "work_package": 202
+    },
+    {
+      "name": "Internal",
+      "patterns": ["timebridge", "invoice|bookkeeping"],
+      "work_package": null
+    }
+  ],
+  "repos": {
+    "acme-website": "Acme Shop",
+    "globex-gateway": "Globex API"
+  },
+  "unassigned_meetings": "google meet|meet\\.google\\.com|zoom meeting|microsoft teams|call",
+  "neighbour": [
+    "\\| (Claude|ChatGPT|DeepSeek Harness) \\|$",
+    "stackoverflow|developer\\.mozilla\\.org|docs\\."
+  ],
+  "meeting_rooms": {
+    "Acme weekly sync": "Acme Shop",
+    "Globex standup": "Globex API",
+    "Family": "personal"
+  },
+  "calls": {
+    "codes": {
+      "abc-defg-hij": "Acme Shop"
+    },
+    "times": {
+      "2026-12-04 15:00": "Globex API"
+    }
+  }
+}
